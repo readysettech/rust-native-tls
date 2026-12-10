@@ -1,5 +1,9 @@
 # Change Log
 
+## [Unreleased]
+
+* OpenSSL: `TlsAcceptor` uses Mozilla's v5 intermediate profile, so servers accept TLS 1.3. The TLS 1.2 cipher list is limited to ECDHE/DHE suites with AEAD ciphers.
+
 ## [v0.2.18]
 
 * Fixed min/max protocol selection fallback for very old OpenSSL versions.
